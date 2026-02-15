@@ -1,0 +1,7 @@
+{
+  "name": "OmniPOS - Modern Cashier System",
+  "description": "A professional, responsive Point of Sale system with inventory management, analytics, and bilingual support (English/Arabic).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
